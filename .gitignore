@@ -2,10 +2,14 @@
 __pycache__/
 *.py[codz]
 *$py.class
-
+# git config --local user.name "Ujjwal Singha Roy"
+# git config --local user.email "ujjwal.ashmita@icloud.com"
+# git config --local credential.helper osxkeychain
+# git config --local credential.username ujjwal-ashmita-alt
 # C extensions
 *.so
-
+datasets/
+images/
 # Distribution / packaging
 .Python
 build/
